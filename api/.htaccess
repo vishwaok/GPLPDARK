@@ -1,0 +1,5 @@
+# Only the two endpoints are reachable; config + library are blocked
+<FilesMatch "^(config|lib)\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
